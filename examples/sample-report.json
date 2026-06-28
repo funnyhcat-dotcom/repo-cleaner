@@ -1,0 +1,16 @@
+[
+  {
+    "path": "/project/a.log",
+    "relativePath": "a.log",
+    "type": "file",
+    "size": 10,
+    "reason": "log file"
+  },
+  {
+    "path": "/project/node_modules",
+    "relativePath": "node_modules",
+    "type": "dir",
+    "size": 128,
+    "reason": "known junk/cache"
+  }
+]

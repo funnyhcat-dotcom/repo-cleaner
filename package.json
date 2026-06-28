@@ -1,0 +1,40 @@
+{
+  "name": "repo-cleaner",
+  "version": "0.1.0",
+  "description": "Safely scan and clean project junk files.",
+  "type": "commonjs",
+  "bin": {
+    "repo-cleaner": "src/index.js"
+  },
+  "files": [
+    "src",
+    "examples",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test",
+    "check": "node --test && node src/index.js --help && node src/index.js --version",
+    "prepublishOnly": "npm run check"
+  },
+  "keywords": [
+    "cli",
+    "developer-tools",
+    "productivity"
+  ],
+  "author": "chuzu",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chuzu/repo-cleaner.git"
+  },
+  "bugs": {
+    "url": "https://github.com/chuzu/repo-cleaner/issues"
+  },
+  "homepage": "https://github.com/chuzu/repo-cleaner#readme"
+}
